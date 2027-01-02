@@ -86,6 +86,8 @@ Developing an AI-powered educational chatbot to help students understand learnin
 
 ## Learning Updates
 
+- Learned variables and data types
+-
 This section documents my learning progress, newly acquired skills, completed mini projects, project development, and technical achievements.
 
 I believe in learning consistently, applying knowledge through practical projects, and improving through experimentation.
